@@ -1,7 +1,7 @@
 replicaCount: 1
 image:
   repository: olegtar/testapp
-  tag: "bbed33a078d10a037f5ce351802b7b6a8f07df2a"
+  tag: "6c8814122ba1a05628c9e49e324197f0848cbe13"
 ingress:
   host: stateofnet.ru
 readinessProbe:
