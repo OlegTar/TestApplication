@@ -20,7 +20,7 @@ otel.ConfigureResource(resource => resource
 otel.WithMetrics(metrics => metrics
     // Metrics provided by OpenTelemetry
     .AddAspNetCoreInstrumentation()
-    .AddMeter(countCalls.Name)
+    .AddMeter(endpointMeter.Name)
     // Metrics provided by ASP.NET Core in .NET 8
     .AddMeter("Microsoft.AspNetCore.Hosting")
     .AddMeter("Microsoft.AspNetCore.Server.Kestrel")
